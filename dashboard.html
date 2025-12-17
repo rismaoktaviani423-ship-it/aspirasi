@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Aspirasi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-bg">
+  <nav>
+    <span id="welcomeUser"></span>
+    <button onclick="logout()">Logout</button>
+  </nav>
+
+  <main class="container">
+    <h2>Form Aspirasi</h2>
+
+    <textarea id="aspirasi" placeholder="Tulis aspirasi atau pendapat Anda..."></textarea>
+    <button onclick="kirimAspirasi()">Kirim Aspirasi</button>
+
+    <h3>Riwayat Aspirasi & Absensi</h3>
+    <ul id="listAspirasi"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
