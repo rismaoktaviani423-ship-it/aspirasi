@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* BACKGROUND */
+.login-bg, .dashboard-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 1.5s ease-in;
+}
+
+/* LOGIN CARD */
+.login-card {
+  background: rgba(255,255,255,0.15);
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  color: white;
+  width: 300px;
+  backdrop-filter: blur(10px);
+  animation: slideUp 1s ease;
+}
+
+.login-card input {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.login-card button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #ffcc00;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-card button:hover {
+  background: #ffdb4d;
+  transform: scale(1.05);
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.4);
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  color: white;
+}
+
+nav button {
+  background: crimson;
+  border: none;
+  padding: 8px 14px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* CONTENT */
+.container {
+  margin-top: 100px;
+  background: rgba(255,255,255,0.15);
+  padding: 30px;
+  border-radius: 15px;
+  color: white;
+  width: 80%;
+  max-width: 600px;
+  animation: fadeIn 1s ease;
+}
+
+textarea {
+  width: 100%;
+  height: 120px;
+  border-radius: 10px;
+  padding: 10px;
+  border: none;
+  margin: 10px 0;
+}
+
+.container button {
+  padding: 10px 20px;
+  border: none;
+  background: #00e676;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+ul {
+  margin-top: 15px;
+}
+
+li {
+  background: rgba(0,0,0,0.3);
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  animation: slideUp 0.5s ease;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes slideUp {
+  from {transform: translateY(20px); opacity: 0;}
+  to {transform: translateY(0); opacity: 1;}
+}
